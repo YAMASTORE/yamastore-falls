@@ -7,8 +7,7 @@
     '.ys-3d{display:inline-block;perspective:700px;vertical-align:top;line-height:0;}' +
     '.ys-3d-in{display:inline-block;position:relative;line-height:0;transform-style:preserve-3d;transform-origin:50% 50% -8px;animation:ys-3d-spin 16s linear infinite;}' +
     '.ys-3d-in img.ys-3d-l{position:absolute!important;left:0;top:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;pointer-events:none;}' +
-    '@keyframes ys-3d-spin{from{transform:rotateY(0deg);}to{transform:rotateY(360deg);}}' +
-    '@media (prefers-reduced-motion:reduce){.ys-3d-in{animation:none;}}';
+    '@keyframes ys-3d-spin{from{transform:rotateY(0deg);}to{transform:rotateY(360deg);}}';
   document.head.appendChild(st);
   function build() {
     var img = document.querySelector(sel);
